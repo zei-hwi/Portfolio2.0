@@ -1,24 +1,41 @@
 const revealTargets = document.querySelectorAll(
-  ".projects, .poetry-card, .website-card, .wait h1, .blogs, .introduce-card, .greeting"
+  ".projects, .poetry-card, .website-card, .pubmat-card, .blogs, .introduce-card"
 );
+const footerRevealTarget = document.querySelector(".greeting");
 const prefersReducedMotion = window.matchMedia(
   "(prefers-reduced-motion: reduce)"
 ).matches;
 
 if ("IntersectionObserver" in window && !prefersReducedMotion) {
+  const revealWhenVisible = (entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  };
+  const revealMargin = Math.round(window.innerHeight * 0.4);
   const revealObserver = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        entry.target.classList.toggle("is-visible", entry.isIntersecting);
-      });
-    },
-    { threshold: 0.15 }
+    revealWhenVisible,
+    {
+      rootMargin: `-${revealMargin}px 0px -${revealMargin}px 0px`,
+      threshold: 0.1,
+    }
   );
 
   revealTargets.forEach((target) => {
     target.classList.add("scroll-reveal");
     revealObserver.observe(target);
   });
+
+  if (footerRevealTarget) {
+    footerRevealTarget.classList.add("scroll-reveal");
+    const footerObserver = new IntersectionObserver(revealWhenVisible, {
+      threshold: 0.1,
+    });
+    footerObserver.observe(footerRevealTarget);
+  }
 }
 
 let activeTransitionOverlay = null;
