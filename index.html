@@ -3,125 +3,94 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Zei | Portfolio</title>
-    <link rel="stylesheet" href="styles.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-    />
-    <link rel="shortcut icon" href="assets/s.png" type="image/x-icon"> 
+    <title>Zei | Websites</title>
+    <link rel="stylesheet" href="website.css" />
+    <link rel="shortcut icon" href="assets/s.png" type="image/x-icon" />
   </head>
-
   <body>
-    <div id="progress"></div>
+    <header class="hero">
+      <nav class="top-nav" aria-label="Breadcrumb">
+        <a class="back-link" href="index.html" aria-label="Back to Portfolio">
+          <span aria-hidden="true">&#8592;</span>
+          <span>Back to Portfolio</span>
+        </a>
+        <span class="page-tag">02 / WEBSITE</span>
+      </nav>
 
-    <main class="container">
-      <div class="logo">
-        <h1 aria-label="Zei">
-          <span class="name-letter" aria-hidden="true">Z</span
-          ><span class="name-letter" aria-hidden="true">E</span
-          ><span class="name-letter" aria-hidden="true">I</span>
-        </h1>
+      <div class="hero-frame">
+        <h1>WEBSITE</h1>
         <div class="divider">
-          <span>Portfolio</span>
-          <span class="tagline">Videographer | Photographer | Editor | Designer | Gamer | Streamer</span>
+          <span>Fictional Websites</span>
         </div>
       </div>
+    </header>
 
-      <footer class="socials" aria-label="Social links">
-        <a
-          href="https://www.linkedin.com/in/rain-fortaliza-9b97213b9/"
-          aria-label="LinkedIn"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <i class="fab fa-linkedin-in" aria-hidden="true"></i>
-        </a>
-        <a
-          href="https://github.com/zei-hwi"
-          aria-label="GitHub"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <i class="fab fa-github" aria-hidden="true"></i>
-        </a>
-        <a
-          href="https://leetcode.com/u/zei-hwi/"
-          aria-label="LeetCode"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <i class="fas fa-code" aria-hidden="true"></i>
-        </a>
-      </footer>
+    <main class="websites-section">
+      <section class="website-grid" aria-label="Website projects">
+        <article class="website-project">
+          <a
+            class="website-link"
+            href="https://brew-bloom-ecru.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Visit Brew and Bloom coffee shop website (opens in a new tab)"
+          >
+            <div class="website-media">
+              <img
+                src="https://brew-bloom-ecru.vercel.app/assets/coffeestore.jpg"
+                alt="Warm, inviting interior of the Brew &amp; Bloom coffee shop"
+              />
+              
+            </div>
+            <div class="website-copy">
+              <div class="website-meta">
+                <span>WEBSITE</span>
+                <span>FICTIONAL COFFEE SHOP</span>
+              </div>
+              <h2>Brew &amp; Bloom</h2>
+              <p>
+                A cozy coffee shop website with a menu, product filters, and
+                reservation form.
+              </p>
+              <span class="website-visit"
+                >Visit website <span aria-hidden="true">&#8599;</span></span
+              >
+            </div>
+          </a>
+        </article>
+
+        <article class="website-project">
+          <a
+            class="website-link"
+            href="../Museum/index.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Visit The Artheum virtual museum website (opens in a new tab)"
+          >
+            <div class="website-media">
+              <img
+                src="assets/museum.jpg"
+                alt="Classical gallery hall and sculpture inside The Artheum virtual museum"
+              />
+            </div>
+            <div class="website-copy">
+              <div class="website-meta">
+                <span>WEBSITE</span>
+                <span>FICTIONAL VIRTUAL MUSEUM</span>
+              </div>
+              <h2>The Artheum</h2>
+              <p>
+                A virtual museum website featuring a 3D curved artwork carousel,
+                art movements, and a curated collection gallery.
+              </p>
+              <span class="website-visit"
+                >Visit website <span aria-hidden="true">&#8599;</span></span
+              >
+            </div>
+          </a>
+        </article>
+      </section>
     </main>
-
-    <section class="section" aria-labelledby="projects-heading">
-      <div class="projects">
-        <h2 id="projects-heading">PROJECTS</h2>
-      </div>
-      <a class="poetry-card" href="poetry.html" aria-labelledby="poetry-title">
-        <div class="poetry-meta">
-          <span class="poetry-number">01</span>
-          <span class="poetry-category">POETRY / SELECTED WORK</span>
-        </div>
-        <div class="poetry-copy">
-          <h3 id="poetry-title">My Book</h3>
-          <p>A personal collection of poetry.</p>
-        </div>
-      </a>
-      <a
-        class="website-card" href="website.html" aria-labelledby="website-title">
-        <div class="website-meta">
-          <span class="website-number">02</span>
-          <span class="website-category">WEBSITE / PORTFOLIO</span>
-        </div>
-        <div class="website-copy">
-          <h3 id="website-title">My Website</h3>
-          <p>A showcase of my web development skills.</p>
-        </div>
-      </a>
-      <a class="pubmat-card" href="pubmat.html" aria-label="Pubmat">
-        <div class="pubmat-meta">
-          <span class="pubmat-number">03</span>
-          <span class="pubmat-category">PUBMAT / PUBLICATION MATERIALS</span>
-        </div>
-        <div class="pubmat-copy">
-          <h3 id="pubmat-copy">PUBMAT</h3>
-          <p>My publication materials</p>
-        </div>
-      </a>
-    </section>
-
-    <section class="introduce" aria-labelledby="blogs-heading">
-      <div class="blogs">
-        <h2 id="blogs-heading">BLOGS</h2>
-      </div>
-      <a
-        class="introduce-card"
-        href="aboutme.html"
-        aria-labelledby="introduce-card"
-      >
-        <div class="introduce-meta">
-          <span class="introduce-number">04</span>
-          <span class="introduce-category">Who Am I?</span>
-        </div>
-        <div class="introduce-copy">
-          <h3 id="introduce-card">About Me</h3>
-          <p>Who Am I and What do i do?</p>
-        </div>
-      </a>
-    </section>
-
-    <section class="Footer">
-      <div class="greeting">
-        <h1>Thank you for visiting my portfolio!</h1>
-        <p>
-          Feel free to reach out to me through my social media links. I look forward to connecting with you!
-        </p>
-      </div>
-    </section>
-
     <script src="script.js"></script>
   </body>
 </html>
